@@ -1,0 +1,8 @@
+sudo useradd -m -s /bin/bash -G sudo <Mbravo>
+sudo useradd -m -s /bin/bash -G sudo Mbravo
+sudo passwd mbravo
+sudo passwd Mbravo
+echo "Mbravo ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/Mbravo
+sudo chmod 440 /etc/sudoers.d/Mbravo
+sudo ls -l /etc/sudoers.d
+sudo usermod -a -G docker Mbravo 

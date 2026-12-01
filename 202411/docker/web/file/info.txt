@@ -1,0 +1,3 @@
+usuario = Mbravo
+ID del usuario = 1002
+Hash pass del usuario = $y$j9T$jCSgAR08hOo7kC/oeaZ9E0$boy.vcf6l9O.iHoYWB4pV04iJOS0m/f0Te7IUHqAQb8

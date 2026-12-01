@@ -1,0 +1,7 @@
+---
+- hosts: all
+ roles:
+ - 2PRecuperatorio
+ - Crea_Carpetas_bravo
+ - Cambia_Propiedad_bravo
+ - Sudoers_bravo

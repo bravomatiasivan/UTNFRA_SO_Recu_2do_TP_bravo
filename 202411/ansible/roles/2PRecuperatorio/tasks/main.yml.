@@ -1,0 +1,28 @@
+---
+- name: Crear grupo GProfesores
+ become: yes
+ ansible.builtin.group:
+ name: GProfesores
+ state: present
+- name: Crear grupo GAlumnos
+ become: yes
+ ansible.builtin.group:
+ name: GAlumnos
+ state: present
+- name: Crear usuario profesor
+ become: yes
+ ansible.builtin.user:
+   name: profesor
+   shell: /bin/bash
+   create_home: yes
+   groups: GProfesores
+   append: yes
+- name: Crear usuario alumno
+ become: yes
+ ansible.builtin.user:
+ name: alumno
+ shell: /bin/bash
+ create_home: yes
+ groups: GAlumnos
+ append: yes
+

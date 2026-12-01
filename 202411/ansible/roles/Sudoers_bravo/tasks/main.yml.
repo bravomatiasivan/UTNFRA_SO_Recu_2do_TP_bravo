@@ -1,0 +1,11 @@
+---
+- name: GProfesores puede usar sudo sin clave
+ become: yes
+ ansible.builtin.copy:
+ content: "%GProfesores ALL=(ALL) NOPASSWD:ALL\n"
+ dest: /etc/sudoers.d/GProfesores
+ owner: root
+ group: root
+ mode: '0440'
+ validate: /usr/sbin/visudo -cf %s
+
